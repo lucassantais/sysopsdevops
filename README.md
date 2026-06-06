@@ -7,14 +7,14 @@ Rapport du projet Devops Atelier Méthodes Agiles de : Lucas Santais, Aurelien T
 Voici les différentes étapes de notre travail,
 
 Ce projet vise à mettre en place une infrastructure serveur complète pour supporter une application Web. L'infrastructure comprend un serveur Ubuntu avec une interface graphique Gnome, un service SSH, VPN, un serveur Grafana pour la visualisation des métriques, un serveur Prometheus pour la collecte des métriques système et applicatives
-nous trouverons ci joint plusieurs scripts pour automatiser le déploiement de tous ces services. Il faudra bien penser a éxécuter Helm en premier avant de déployer les autres scripts.
+nous trouverons ci joint plusieurs scripts pour automatiser le déploiement de tous ces services. Il faudra bien penser a exécuter Helm en premier avant de déployer les autres scripts.
 Il y a un script qui permet de tout refaire d'un coup, il englobe toutes les installations de services ("Script_englobant_tout_grafana_prometheus.sh")
 
 **Installation**
 
 ```
 cd ~
-curl -O https://github.com/lucassantais/sysopsdevops/tree/main/Dossier%20Script%20Bash/OS-config.sh
+curl -O https://raw.githubusercontent.com/lucassantais/sysopsdevops/main/Dossier%20Script%20Bash/OS-config.sh
 chmod +x OS-config.sh
 sudo ./OS-config.sh
 ```
@@ -27,7 +27,7 @@ Configuration d'un serveur Prometheus pour la collecte des métriques système e
 
 
 Cloner le dépôt GitHub vers votre machine locale :
-git clone https://github.com/"votre-utilisateur"/@projetsysposdevops
+git clone https://github.com/lucassantais/sysopsdevops
 
 **Organigramme** retraçant toutes les étapes de notre travail et les solutions que nous avons trouvé afin de contourner nos problèmes.
 
